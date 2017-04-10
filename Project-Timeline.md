@@ -1,5 +1,28 @@
-## Week 1
-* Form Project Team | [Project Team]()
+## Week 1 (April 2 - April 8)
+* Form Project Team | [Team Members](https://github.com/shl202/CSE252C/wiki/Team-Members)
 
-## Week 2
+## Week 2 (April 9 - April 15)
 * Decide on paper to present and project topic
+
+## Week 3 (April 16 - April 22)
+
+## Week 4 (April 23 - April 29)
+* Submit Project Proposal (Before May 1, at 11:59 PM)
+
+## Week 5 (April 30 - May 6)
+* Submit Revised Project Proposal (Before Monday, May 8, at 11:59 PM)
+
+## Week 6 (May 7 - May 13)
+
+## Week 7 (May 14 - May 20)
+
+## Week 8 (May 21 - May 27)
+
+## Week 9 (May 28 - June 3)
+* Submit a complete, polished draft of your project report in pdf format (Before Monday, June 5, at 11:59 PM)
+
+## Week 10 (June 4 - June 10)
+* Submit the final version of your project report (Before Monday, June 12 at 11:59 PM)
+
+## Finals Week (June 11 - June 17)
+
