@@ -3,3 +3,7 @@ Welcome to the CSE252C wiki!
 This project aims re-implement an state of art visual tracking paper.
 
  
+## Table of Content
+[1. Team Members](https://github.com/shl202/CSE252C/wiki/Team-Members) 
+
+[2. Resources](https://github.com/shl202/CSE252C/wiki/Resources) 
