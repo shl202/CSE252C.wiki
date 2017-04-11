@@ -7,10 +7,10 @@
 ## Week 3 (April 16 - April 22)
 
 ## Week 4 (April 23 - April 29)
-* Submit Project Proposal (Before Monday, May 1, at 11:59 PM)
+* [Submit Project Proposal](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, May 1, at 11:59 PM)
 
 ## Week 5 (April 30 - May 6)
-* Submit Revised Project Proposal (Before Monday, May 8, at 11:59 PM)
+* [Submit Revised Project Proposal](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, May 8, at 11:59 PM)
 
 ## Week 6 (May 7 - May 13)
 
@@ -19,10 +19,10 @@
 ## Week 8 (May 21 - May 27)
 
 ## Week 9 (May 28 - June 3)
-* Submit a complete, polished draft of your project report in pdf format (Before Monday, June 5, at 11:59 PM)
+* [Submit a complete, polished draft of your project report in pdf format.](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, June 5, at 11:59 PM)
 
 ## Week 10 (June 4 - June 10)
-* Submit the final version of your project report (Before Monday, June 12 at 11:59 PM)
+* [Submit the final version of your project report.](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, June 12 at 11:59 PM)
 
 ## Finals Week (June 11 - June 17)
 
