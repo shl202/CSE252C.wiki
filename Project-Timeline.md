@@ -7,10 +7,10 @@
 ## Week 3 (April 16 - April 22)
 
 ## Week 4 (April 23 - April 29)
-* [Submit Project Proposal](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, May 1, at 11:59 PM)
+* [Submit Project Proposal.](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, May 1, at 11:59 PM)
 
 ## Week 5 (April 30 - May 6)
-* [Submit Revised Project Proposal](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, May 8, at 11:59 PM)
+* [Submit Revised Project Proposal.](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, May 8, at 11:59 PM)
 
 ## Week 6 (May 7 - May 13)
 
