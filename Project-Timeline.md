@@ -18,9 +18,9 @@
 
 ## Week 7 (May 14 - May 20)
 * Implement LaRank Algorithm. (Before Wednesday, May 17)
+* Implement Budget Maintenance. (Before Sunday, May 21) 
 
 ## Week 8 (May 21 - May 27)
-* Implement Budget Maintenance. (Before Sunday, May 21) 
 * Paper presentation (Wednesday, May 24)
 
 ## Week 9 (May 28 - June 3)
