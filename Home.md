@@ -1,6 +1,6 @@
 Welcome to the CSE252C wiki!
 
-This project aims re-implement [Struck](http://www.samhare.net/research/files/iccv2011_struck.pdf), an state of art visual tracking paper.
+This project aims re-implement [Struck](http://www.samhare.net/research/files/iccv2011_struck.pdf), an state of art visual paper using adaptive tracking by detection.
 
  
 ## Table of Content
