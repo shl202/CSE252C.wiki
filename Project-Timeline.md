@@ -10,13 +10,17 @@
 * [Submit Project Proposal.](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, May 1, at 11:59 PM)
 
 ## Week 5 (April 30 - May 6)
+* Use Haar Feature to detect the initial position of the object. (Before Sunday, May 7)
+* Implement Gaussian Kernel Corresponding to Haar Feature. (Before Sunday, May 7)
 * [Submit Revised Project Proposal.](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, May 8, at 11:59 PM)
 
 ## Week 6 (May 7 - May 13)
 
 ## Week 7 (May 14 - May 20)
+* Implement LaRank Algorithm. (Before Wednesday, May 17)
 
 ## Week 8 (May 21 - May 27)
+* Implement Budget Maintenance. (Before Sunday, May 21) 
 * Paper presentation May 24
 
 ## Week 9 (May 28 - June 3)
