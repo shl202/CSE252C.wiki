@@ -21,7 +21,7 @@
 
 ## Week 8 (May 21 - May 27)
 * Implement Budget Maintenance. (Before Sunday, May 21) 
-* Paper presentation May 24
+* Paper presentation (Wednesday, May 24)
 
 ## Week 9 (May 28 - June 3)
 * [Submit a complete, polished draft of your project report in pdf format.](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, June 5, at 11:59 PM)
