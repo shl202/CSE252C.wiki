@@ -24,6 +24,7 @@
 * Paper presentation (Wednesday, May 24)
 
 ## Week 9 (May 28 - June 3)
+* Investigate into multi-kernel learning and feature selection (Wednesday, May 31)
 * [Submit a complete, polished draft of your project report in pdf format.](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, June 5, at 11:59 PM)
 
 ## Week 10 (June 4 - June 10)
