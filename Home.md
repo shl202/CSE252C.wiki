@@ -1,6 +1,6 @@
 Welcome to the CSE252C wiki!
 
-This project aims re-implement an state of art visual tracking paper.
+This project aims re-implement [Struck]() an state of art visual tracking paper.
 
  
 ## Table of Content
