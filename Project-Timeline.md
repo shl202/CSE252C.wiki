@@ -7,7 +7,7 @@
 ## Week 3 (April 16 - April 22)
 
 ## Week 4 (April 23 - April 29)
-* [Submit Project Proposal.](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) | [[pdf]](https://github.com/shl202/CSE252C/blob/master/cse-252c-project-proposal.pdf)
+* [Submit Project Proposal.](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) | [\[pdf\]](https://github.com/shl202/CSE252C/blob/master/cse-252c-project-proposal.pdf)
 
 ## Week 5 (April 30 - May 6)
 * Use Haar Feature to detect the initial position of the object. (Before Sunday, May 7)
