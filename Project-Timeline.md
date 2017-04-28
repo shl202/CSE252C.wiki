@@ -2,7 +2,7 @@
 * Form Project Team | [Team Members](https://github.com/shl202/CSE252C/wiki/Team-Members)
 
 ## Week 2 (April 9 - April 15)
-* Decide on paper to present and project topic [Struck](https://57df853f-a-b7668c4d-s-sites.googlegroups.com/a/samhare.net/samhare/research/files/iccv2011_struck.pdf?attachauth=ANoY7crvv1eP_PQ7nTfPomih59M2_fntQ5bQGDZbnL31rXknAGaYBJPpbYRMbRz_-prNOmWrOlP1KxiLHus1jzHkIyMELD9NXacvX7WGNtSaVpnaYyzSWPd1sBWJKj4cZmInocEhgaDxklP0QAnBIL9BwTbfCyvH0U8W-cT8uqTXCKsuKMzQkn0StwNztFcK-_C09WjabqzBy7joVEvnyOOtW6-ii2iqL_-XQu6Nq31-Z1WmC7W_2Qg%3D&attredirects=0)
+* Decide on paper to present and project topic | [Struck](https://57df853f-a-b7668c4d-s-sites.googlegroups.com/a/samhare.net/samhare/research/files/iccv2011_struck.pdf?attachauth=ANoY7crvv1eP_PQ7nTfPomih59M2_fntQ5bQGDZbnL31rXknAGaYBJPpbYRMbRz_-prNOmWrOlP1KxiLHus1jzHkIyMELD9NXacvX7WGNtSaVpnaYyzSWPd1sBWJKj4cZmInocEhgaDxklP0QAnBIL9BwTbfCyvH0U8W-cT8uqTXCKsuKMzQkn0StwNztFcK-_C09WjabqzBy7joVEvnyOOtW6-ii2iqL_-XQu6Nq31-Z1WmC7W_2Qg%3D&attredirects=0)
 
 ## Week 3 (April 16 - April 22)
 
