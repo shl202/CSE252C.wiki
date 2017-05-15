@@ -12,7 +12,7 @@
 ## Week 5 (April 30 - May 6)
 * Use Haar Feature to detect the initial position of the object. (Before Sunday, May 7)
 * Implement Gaussian Kernel Corresponding to Haar Feature. (Before Sunday, May 7)
-* [Revised Project Proposal.] | [\[pdf\]](https://github.com/shl202/CSE252C/blob/master/cse-252c-revised-project-proposal.pdf)
+* Revised Project Proposal. | [\[pdf\]](https://github.com/shl202/CSE252C/blob/master/cse-252c-revised-project-proposal.pdf)
 ## Week 6 (May 7 - May 13)
 
 ## Week 7 (May 14 - May 20)
