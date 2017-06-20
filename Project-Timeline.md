@@ -27,7 +27,7 @@
 * [Submit a complete, polished draft of your project report in pdf format.](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, June 5, at 11:59 PM)
 
 ## Week 10 (June 4 - June 10)
-* [Submit the final version of your project report.](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, June 12 at 11:59 PM) | [\[pdf\]](https://github.com/shl202/CSE252C/blob/master/Reimplementationof%20Struck%20Report.pdf)
+* [Submit the final version of your project report.](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) | [\[pdf\]](https://github.com/shl202/CSE252C/blob/master/Reimplementationof%20Struck%20Report.pdf)
 
 ## Finals Week (June 11 - June 17)
 
