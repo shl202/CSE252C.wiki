@@ -16,18 +16,18 @@
 ## Week 6 (May 7 - May 13)
 
 ## Week 7 (May 14 - May 20)
-* Implement LaRank Algorithm. (Before Wednesday, May 17)
-* Implement Budget Maintenance. (Before Sunday, May 21) 
+* Implement LaRank Algorithm. 
+* Implement Budget Maintenance. 
 
 ## Week 8 (May 21 - May 27)
-* Paper presentation (Wednesday, May 24)
+* Paper presentation. | [\[pdf\]](https://github.com/shl202/CSE252C/blob/master/Reimplementation%20of%20Struck%20Presentation.pdf)
 
 ## Week 9 (May 28 - June 3)
-* Investigate into multi-kernel learning and feature selection (Wednesday, May 31)
+* Investigate into multi-kernel learning and feature selection. 
 * [Submit a complete, polished draft of your project report in pdf format.](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, June 5, at 11:59 PM)
 
 ## Week 10 (June 4 - June 10)
-* [Submit the final version of your project report.](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, June 12 at 11:59 PM)
+* [Submit the final version of your project report.](http://cseweb.ucsd.edu/classes/sp17/cse252C-a/project.html) (Before Monday, June 12 at 11:59 PM) | [\[pdf\]](https://github.com/shl202/CSE252C/blob/master/Reimplementationof%20Struck%20Report.pdf)
 
 ## Finals Week (June 11 - June 17)
 
