@@ -9,3 +9,5 @@ This project aims re-implement [Struck](http://www.samhare.net/research/files/ic
 [2. Project Timeline](https://github.com/shl202/CSE252C/wiki/Project-Timeline)
 
 [3. Resources](https://github.com/shl202/CSE252C/wiki/Resources) 
+
+[4. Final Project Report](https://github.com/shl202/CSE252C/blob/master/Reimplementationof%20Struck%20Report.pdf)
